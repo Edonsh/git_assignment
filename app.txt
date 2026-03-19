@@ -4,4 +4,3 @@ add logout feature
 new feature to master(step5)
 new feature
 
-bad feature
